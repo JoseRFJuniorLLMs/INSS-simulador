@@ -1,0 +1,51 @@
+rules_version = '2';
+
+// Regras de segurança do Firestore do Simulado INSS.
+//
+// - Qualquer pessoa pode LER as questões (o simulado é público).
+// - Só administradores podem CRIAR, EDITAR ou APAGAR questões.
+// - Administrador = conta Google com um documento em admins/<e-mail da conta>.
+//   Para incluir alguém, crie no console do Firebase (Firestore Database) a
+//   coleção "admins" e um documento com ID igual ao e-mail (pode ficar vazio).
+// - Todo o resto do banco fica fechado.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && exists(/databases/$(database)/documents/admins/$(request.auth.token.email));
+    }
+
+    function textoValido(t) {
+      return t is string && t.size() > 0 && t.size() <= 5000;
+    }
+
+    function questaoValida(q) {
+      return q.keys().hasAll(['categoria', 'enunciado', 'opcoes', 'correta', 'explicacao'])
+        && q.keys().hasOnly(['categoria', 'enunciado', 'opcoes', 'correta', 'explicacao', 'criadoEm'])
+        && q.categoria in ['seguridade', 'portugues', 'informatica', 'administrativo', 'constitucional']
+        && textoValido(q.enunciado)
+        && textoValido(q.explicacao)
+        && q.opcoes is list && q.opcoes.size() == 4
+        && textoValido(q.opcoes[0]) && textoValido(q.opcoes[1])
+        && textoValido(q.opcoes[2]) && textoValido(q.opcoes[3])
+        && q.correta is int && q.correta >= 0 && q.correta <= 3
+        && (!('criadoEm' in q) || q.criadoEm is timestamp);
+    }
+
+    match /questoes/{questaoId} {
+      allow read: if true;
+      allow create, update: if isAdmin() && questaoValida(request.resource.data);
+      allow delete: if isAdmin();
+    }
+
+    // Cada pessoa logada só consegue consultar o próprio registro de admin.
+    // Ninguém grava aqui pelo site: a lista é mantida pelo console do Firebase.
+    match /admins/{email} {
+      allow read: if request.auth != null && request.auth.token.email == email;
+      allow write: if false;
+    }
+  }
+}

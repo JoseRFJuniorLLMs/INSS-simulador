@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=1.1.0">
 </head>
 <body>
     <header class="header">
@@ -29,8 +29,17 @@
         <div class="welcome-card" style="text-align: left;">
             <h2>Adicionar Nova Questão</h2>
             <p>Preencha o formulário abaixo para adicionar uma nova questão ao banco de dados do Firebase.</p>
-            
-            <form id="add-question-form" class="admin-form">
+
+            <div class="auth-box">
+                <p id="auth-status" class="auth-status">Verificando acesso...</p>
+                <button type="button" id="btn-login" class="btn btn-primary hidden">Entrar com Google</button>
+                <div id="auth-user" class="auth-user hidden">
+                    <span>Conectado como <strong id="auth-email"></strong></span>
+                    <button type="button" id="btn-logout" class="btn btn-outline">Sair</button>
+                </div>
+            </div>
+
+            <form id="add-question-form" class="admin-form hidden">
                 <div class="form-group">
                     <label>Categoria:</label>
                     <select id="categoria" required>
@@ -78,7 +87,6 @@
         </div>
     </main>
 
-    <script type="module" src="js/firebase-config.js"></script>
-    <script type="module" src="js/admin.js"></script>
+    <script type="module" src="js/admin.js?v=1.1.0"></script>
 </body>
 </html>

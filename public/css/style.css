@@ -234,6 +234,18 @@ body {
 #form-msg.success { background: var(--success-light); color: var(--success); }
 #form-msg.error { background: var(--danger-light); color: var(--danger); }
 
+/* Admin Login */
+.auth-box {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 12px;
+  padding: 16px; margin: 20px 0; border: 1px solid var(--gray-200);
+  border-radius: 10px; background: var(--gray-50);
+}
+.auth-status { font-size: 14px; color: var(--gray-600); margin: 0; }
+.auth-status.error { color: var(--danger); font-weight: 600; }
+.auth-user { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; color: var(--gray-700); }
+.btn-outline { background: white; color: var(--primary); border: 1px solid var(--gray-300); padding: 8px 16px; font-size: 14px; }
+.btn-outline:hover { background: var(--primary-light); }
+
 /* ============================================
    RETRY BADGE (Spaced Repetition)
    ============================================ */
