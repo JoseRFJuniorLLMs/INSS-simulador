@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulado INSS - Preparação Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=1.0.1">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo">
+                <div class="logo-icon">INSS</div>
+                <div>
+                    <h1>Simulado INSS</h1>
+                    <span>Preparação Premium</span>
+                </div>
+            </div>
+            <div class="header-nav">
+                <button class="pomo-toggle-btn" id="pomo-toggle">🍅 Pomodoro</button>
+                <a href="admin.html" class="nav-link">Adicionar Questões</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Home Screen -->
+        <div id="home-screen" class="screen active">
+
+
+            <h3 class="section-title">Escolha uma Categoria</h3>
+            <div class="category-grid">
+                <div class="cat-card" data-category="seguridade">
+                    <div class="cat-icon">🛡️</div>
+                    <h4>Seguridade Social</h4>
+                </div>
+                <div class="cat-card" data-category="portugues">
+                    <div class="cat-icon">📚</div>
+                    <h4>Língua Portuguesa</h4>
+                </div>
+                <div class="cat-card" data-category="informatica">
+                    <div class="cat-icon">💻</div>
+                    <h4>Informática</h4>
+                </div>
+                <div class="cat-card" data-category="administrativo">
+                    <div class="cat-icon">⚖️</div>
+                    <h4>Dir. Administrativo</h4>
+                </div>
+                <div class="cat-card" data-category="constitucional">
+                    <div class="cat-icon">📜</div>
+                    <h4>Dir. Constitucional</h4>
+                </div>
+                <div class="cat-card" data-category="todos">
+                    <div class="cat-icon">🎲</div>
+                    <h4>Simulado Completo</h4>
+                </div>
+            </div>
+
+            <div class="actions-center">
+                <button id="start-btn" class="btn btn-primary btn-lg" disabled>Selecione uma categoria</button>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="back-btn" id="quit-quiz">← Sair do Simulado</div>
+                <div class="quiz-score">
+                    <span class="score-correct" id="score-correct">Acertos: 0</span>
+                    <span class="score-wrong" id="score-wrong">Erros: 0</span>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <div class="question-meta">
+                    <span class="q-tag" id="q-category">Categoria</span>
+                    <span class="retry-badge hidden" id="q-retry">🔁 Revisão</span>
+                    <span class="question-number" id="q-number">Questão 1 de 10</span>
+                </div>
+                
+                <h2 class="question-text" id="q-text">Carregando pergunta...</h2>
+                
+                <div class="options" id="q-options">
+                    <!-- Opções injetadas pelo JS -->
+                </div>
+
+                <div class="explanation hidden" id="q-explanation">
+                    <strong>Comentário:</strong>
+                    <span id="explanation-text"></span>
+                </div>
+
+                <!-- Notes Section -->
+                <div class="notes-section">
+                    <button class="notes-toggle" id="notes-toggle">
+                        📝 Minhas Anotações
+                        <span class="note-indicator" id="note-indicator"></span>
+                    </button>
+                    <div class="notes-body" id="notes-body">
+                        <textarea class="notes-textarea" id="notes-textarea" placeholder="Escreva suas anotações sobre esta questão..."></textarea>
+                        <div class="notes-saved" id="notes-saved">✓ Anotação salva automaticamente</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quiz-nav">
+                <button id="next-btn" class="btn btn-primary hidden">Próxima Questão</button>
+                <button id="finish-btn" class="btn btn-success hidden">Finalizar Simulado</button>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="results-screen" class="screen">
+            <div class="results-card">
+                <h2 class="results-status" id="results-status">Resultado</h2>
+                <div class="results-score">
+                    <svg viewBox="0 0 100 100">
+                        <circle class="bg" cx="50" cy="50" r="45"></circle>
+                        <circle class="fg" cx="50" cy="50" r="45" id="results-circle"></circle>
+                    </svg>
+                    <div class="results-percent">
+                        <span class="num" id="results-percent-text">0%</span>
+                        <span class="label">Acertos</span>
+                    </div>
+                </div>
+                
+                <div class="results-stats">
+                    <div class="result-stat">
+                        <div class="val" id="res-total">10</div>
+                        <div class="lbl">Total</div>
+                    </div>
+                    <div class="result-stat">
+                        <div class="val score-correct" id="res-correct">0</div>
+                        <div class="lbl">Acertos</div>
+                    </div>
+                    <div class="result-stat">
+                        <div class="val score-wrong" id="res-wrong">0</div>
+                        <div class="lbl">Erros</div>
+                    </div>
+                </div>
+
+                <button class="btn btn-primary btn-lg" id="restart-btn">Voltar ao Início</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pomodoro Widget -->
+    <div class="pomodoro-widget" id="pomodoro-widget">
+        <div class="pomodoro-pill">
+            <div class="pomodoro-header">
+                <span class="pomodoro-title">Pomodoro</span>
+                <span class="pomodoro-cycle" id="pomo-cycle">Ciclo 1/4</span>
+            </div>
+            <div class="pomodoro-mode" id="pomo-mode"><span class="mode-icon">📖</span> Tempo de Estudo</div>
+            <div class="pomodoro-time" id="pomo-time">25:00</div>
+            <div class="pomodoro-progress">
+                <div class="pomodoro-progress-bar" id="pomo-progress" style="width: 100%"></div>
+            </div>
+            <div class="pomodoro-controls">
+                <button class="pomo-btn pomo-btn-play" id="pomo-play">▶ Iniciar</button>
+                <button class="pomo-btn pomo-btn-wim" id="pomo-wim" title="Respiração Wim Hof">🫁</button>
+                <button class="pomo-btn pomo-btn-reset" id="pomo-reset" title="Resetar">⟳</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wim Hof Breathing Overlay -->
+    <div class="wimhof-overlay" id="wimhof-overlay">
+        <div class="wimhof-title">Wim Hof Breathing</div>
+        <div class="wimhof-subtitle">Relaxe e siga o ritmo da respiração</div>
+        <div class="wimhof-instruction" id="wh-instruction">Preparar...</div>
+        <div class="wimhof-circle-container">
+            <div class="wimhof-circle" id="wh-circle">
+                <div class="wimhof-counter" id="wh-counter">0</div>
+                <div class="wimhof-counter-label" id="wh-counter-label">respirações</div>
+            </div>
+        </div>
+        <div class="wimhof-breath-dots" id="wh-dots"></div>
+        <div class="wimhof-actions">
+            <button class="wimhof-skip" id="wh-skip">Pular ✕</button>
+        </div>
+    </div>
+
+    <!-- Firebase SDK (Modular) e Lógica do App -->
+    <script type="module" src="js/firebase-config.js"></script>
+    <script type="module" src="js/app.js?v=1.0.1"></script>
+</body>
+</html>
