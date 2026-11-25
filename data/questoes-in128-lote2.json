@@ -1,0 +1,770 @@
+[
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN PRES/INSS nº 128/2022, período de carência é:",
+    "opcoes": [
+      "o tempo correspondente ao número mínimo de contribuições indispensáveis para que o requerente faça jus ao benefício.",
+      "o período em que o segurado mantém a qualidade de segurado sem contribuir.",
+      "o tempo total de contribuição exigido para qualquer aposentadoria.",
+      "o prazo que o segurado tem para requerer o benefício após o fato gerador."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 189 da IN 128/2022: período de carência é o tempo correspondente ao número mínimo de contribuições indispensáveis para que o requerente faça jus ao benefício, consideradas as competências com contribuição igual ou superior à mínima mensal. O período sem contribuir mantendo a qualidade de segurado é o período de graça (art. 184)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, considera-se presumido o recolhimento das contribuições do empregado doméstico, descontadas pelo empregador doméstico, a partir da competência:",
+    "opcoes": [
+      "abril de 2003.",
+      "junho de 2015.",
+      "novembro de 2019.",
+      "julho de 1991."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 189, § 2º, da IN 128/2022: a partir da competência junho de 2015, por força da Lei Complementar nº 150/2015. Abril de 2003 é a referência para o contribuinte individual prestador de serviço a empresa (§ 1º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Para o contribuinte individual (inclusive o MEI), o facultativo e o segurado especial que contribui facultativamente, o período de carência, segundo a IN 128/2022, inicia-se:",
+    "opcoes": [
+      "na data da filiação, independentemente de recolhimento.",
+      "na data da inscrição no CNIS.",
+      "a partir do efetivo recolhimento da primeira contribuição em dia.",
+      "a partir da primeira contribuição, ainda que recolhida em atraso."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 191 da IN 128/2022: a carência inicia-se a partir do efetivo recolhimento da primeira contribuição em dia, não sendo consideradas as contribuições em atraso referentes a competências anteriores. A regra não se aplica ao contribuinte individual prestador de serviço a empresa a partir de 1º/04/2003 (parágrafo único)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, considera-se para efeito de carência:",
+    "opcoes": [
+      "o período de aviso prévio indenizado.",
+      "o período em que o segurado esteve em gozo de auxílio-acidente.",
+      "o período de retroação da data do início das contribuições (DIC).",
+      "o período em que o segurado recebeu salário-maternidade, exceto o do segurado especial que não contribui facultativamente."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 193, I, da IN 128/2022. As demais situações estão entre as que NÃO são computadas como carência (art. 194, III, VI e VII)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Para benefícios requeridos a partir de 20 de dezembro de 2019, o período em gozo de benefício por incapacidade ACIDENTÁRIO é computado para fins de carência, segundo a IN 128/2022:",
+    "opcoes": [
+      "intercalado ou não com períodos de contribuição ou atividade.",
+      "somente se intercalado com períodos de contribuição ou atividade.",
+      "somente para residentes no RS, SC e PR.",
+      "em nenhuma hipótese."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 193, § 3º, da IN 128/2022 (ACP nº 0216249-77.2017.4.02.5101): o benefício por incapacidade previdenciário conta para carência se intercalado com contribuição ou atividade; o acidentário, intercalado ou não."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, independem de carência:",
+    "opcoes": [
+      "pensão por morte, auxílio-reclusão e salário-família.",
+      "auxílio-acidente, salário-família, pensão por morte e salário-maternidade.",
+      "aposentadoria por incapacidade permanente, em qualquer caso, e pensão por morte.",
+      "auxílio por incapacidade temporária, em qualquer caso, e salário-família."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 195 da IN 128/2022: independem de carência o auxílio-acidente, o salário-família, a pensão por morte, a reabilitação profissional, o serviço social e o salário-maternidade. O auxílio-reclusão exige 24 contribuições para fatos geradores a partir de 18/01/2019 (art. 198), e os benefícios por incapacidade, em regra, 12 (art. 196)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Um segurado com apenas 5 contribuições sofre um acidente de trânsito, sem relação com o trabalho, e fica incapacitado por 60 dias. Segundo a IN 128/2022, quanto à carência para o auxílio por incapacidade temporária:",
+    "opcoes": [
+      "exigem-se 12 contribuições, pois o acidente não foi do trabalho.",
+      "exigem-se 6 contribuições, metade da carência.",
+      "não é exigida, pois se trata de acidente de qualquer natureza.",
+      "exigem-se 4 contribuições, um terço da carência."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 196, II, da IN 128/2022: não se exige carência nos casos de acidente de qualquer natureza, de acidente do trabalho, de doença profissional ou do trabalho, ou de doenças e afecções especificadas em lista. A regra geral é de 12 contribuições (inciso I)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, para fatos geradores ocorridos a partir de 18 de janeiro de 2019, a carência exigida para o auxílio-reclusão é de:",
+    "opcoes": [
+      "12 contribuições mensais.",
+      "18 contribuições mensais.",
+      "nenhuma, pois o benefício é isento de carência.",
+      "24 contribuições mensais."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 198, II, e art. 383, III, da IN 128/2022: 24 contribuições mensais para fatos geradores a partir de 18/01/2019 (MP nº 871/2019). Até 17/01/2019, o benefício era isento de carência."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Para as aposentadorias programáveis, a carência exigida do segurado inscrito a partir de 25 de julho de 1991 é, segundo a IN 128/2022, de:",
+    "opcoes": [
+      "180 contribuições mensais.",
+      "120 contribuições mensais.",
+      "240 contribuições mensais.",
+      "a constante da tabela progressiva do art. 142 da Lei nº 8.213/1991."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 199, II, da IN 128/2022. A tabela progressiva do art. 142 da Lei nº 8.213/1991 aplica-se ao segurado inscrito até 24/07/1991 (inciso I)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, para fatos geradores a partir de 5 de abril de 2024, após a perda da qualidade de segurado, as contribuições anteriores só serão computadas para a carência do auxílio por incapacidade temporária depois que o segurado contar, a partir da nova filiação, com no mínimo:",
+    "opcoes": [
+      "4 contribuições (um terço da carência).",
+      "6 contribuições (metade da carência).",
+      "12 contribuições (total da carência).",
+      "3 contribuições."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 200 da IN 128/2022 (tabela): para fatos geradores a partir de 18/06/2019 (Lei nº 13.846/2019) e também a partir de 05/04/2024, exigem-se 6 contribuições (1/2 da carência) para os benefícios por incapacidade."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Em razão do julgamento da ADI nº 2.110, que declarou inconstitucional o inciso III do art. 25 da Lei nº 8.213/1991, a IN 128/2022 estabelece que o salário-maternidade:",
+    "opcoes": [
+      "passou a exigir 10 contribuições de todas as categorias de segurados.",
+      "passou a exigir 5 contribuições após a perda da qualidade de segurado.",
+      "é isento de carência para novos requerimentos a partir de 05/04/2024 e para os pendentes de análise nessa data.",
+      "continua exigindo 10 contribuições do contribuinte individual e do facultativo."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 200, § 4º, e art. 195, VI, da IN 128/2022: a isenção de carência ao salário-maternidade aplica-se aos requerimentos a partir de 5 de abril de 2024 (publicação da decisão da ADI nº 2.110) e aos pendentes de análise até essa data, independentemente da data do fato gerador."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, consideram-se benefícios programáveis:",
+    "opcoes": [
+      "todos os benefícios previdenciários, inclusive o auxílio por incapacidade temporária.",
+      "as aposentadorias e a pensão por morte.",
+      "apenas a aposentadoria programada e a aposentadoria especial.",
+      "as aposentadorias, em suas diversas modalidades, ressalvada a aposentadoria por incapacidade permanente."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 244 da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, as aposentadorias programáveis independem da manutenção da qualidade de segurado, EXCETO:",
+    "opcoes": [
+      "a aposentadoria por idade do trabalhador rural do segurado especial que não contribui facultativamente.",
+      "a aposentadoria especial.",
+      "a aposentadoria programada do professor.",
+      "a aposentadoria por idade da pessoa com deficiência."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 245, § 1º, da IN 128/2022: nesse caso, o segurado deve estar no exercício da atividade ou em prazo de qualidade de segurado nessa categoria quando preencher os requisitos, ressalvado o direito adquirido."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Para o segurado empregado, inclusive o doméstico, a data de início da aposentadoria programável será a data do desligamento do emprego quando o benefício for requerido em até:",
+    "opcoes": [
+      "30 dias depois do desligamento.",
+      "90 dias depois do desligamento.",
+      "60 dias depois do desligamento.",
+      "180 dias depois do desligamento."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 245, § 3º, I, da IN 128/2022: a DIB é a data do desligamento quando requerida em até 90 dias depois dela; caso contrário, ou se não houver desligamento, é a DER. Para os demais segurados, a DIB é a DER (inciso II)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, a aposentadoria com DER a partir de 14 de novembro de 2019, concedida com a utilização de tempo de contribuição decorrente de cargo, emprego ou função pública vinculado ao RGPS:",
+    "opcoes": [
+      "permite a manutenção do vínculo, desde que o segurado renuncie ao abono.",
+      "suspende o vínculo pelo prazo de 2 anos.",
+      "acarreta o rompimento do vínculo que gerou o referido tempo de contribuição.",
+      "não produz qualquer efeito sobre o vínculo."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 246, caput e § 1º, da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Para fins de concessão de aposentadoria, NÃO é considerado trabalhador rural, segundo a IN 128/2022:",
+    "opcoes": [
+      "o empregado rural.",
+      "o trabalhador avulso que presta serviço de natureza rural.",
+      "o segurado especial.",
+      "o empregado doméstico."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 247, parágrafo único, da IN 128/2022: não são trabalhadores rurais, para fins de aposentadoria, os empregados domésticos, os produtores rurais e os pescadores profissionais (salvo se segurados especiais, art. 248) e os garimpeiros que não comprovem regime de economia familiar."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Ao segurado filiado ao RGPS a partir de 14 de novembro de 2019, a aposentadoria programada será concedida, cumprida a carência, com:",
+    "opcoes": [
+      "62 anos de idade e 15 anos de contribuição, se mulher; 65 anos de idade e 20 anos de contribuição, se homem.",
+      "60 anos de idade e 15 anos de contribuição, se mulher; 65 anos de idade e 15 anos de contribuição, se homem.",
+      "62 anos de idade e 20 anos de contribuição, para ambos os sexos.",
+      "65 anos de idade e 15 anos de contribuição, para ambos os sexos."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 249 da IN 128/2022. Para os filiados até 13/11/2019, essas regras aplicam-se se mais vantajosas (§ 1º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Para o professor filiado ao RGPS a partir de 14 de novembro de 2019, com tempo exclusivamente em magistério na educação básica, a aposentadoria programada exige:",
+    "opcoes": [
+      "55 anos de idade, se mulher, e 60, se homem, com 30 anos de contribuição.",
+      "57 anos de idade, se mulher, e 60, se homem, com 25 anos de contribuição em magistério para ambos os sexos.",
+      "60 anos de idade, se mulher, e 65, se homem, com 25 anos de magistério.",
+      "57 anos de idade para ambos os sexos, com 30 anos de magistério."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 250 da IN 128/2022: 57 anos (mulher) e 60 anos (homem), e 25 anos de contribuição, para ambos os sexos, exclusivamente em efetivo exercício de magistério na educação infantil, no ensino fundamental ou no ensino médio."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Quanto ao tempo de magistério na educação infantil, no ensino fundamental ou no ensino médio, a IN 128/2022 estabelece que:",
+    "opcoes": [
+      "pode ser convertido em tempo comum com acréscimo de 40%.",
+      "pode ser convertido em tempo comum apenas se exercido até 1998.",
+      "é vedada a sua conversão em tempo de serviço comum, exercido em qualquer época.",
+      "pode ser convertido em tempo especial."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 255, § 2º, da IN 128/2022. Não confundir com o acréscimo de 17% (homem) e 20% (mulher) do art. 251, § 1º, regra transitória específica para o tempo de magistério exercido até 16/12/1998 por quem optar pela aposentadoria por tempo de contribuição."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "A aposentadoria por idade dos trabalhadores rurais (art. 247), cumprida a carência, é devida ao segurado que completar:",
+    "opcoes": [
+      "60 anos, se mulher, e 65 anos, se homem.",
+      "62 anos, se mulher, e 65 anos, se homem.",
+      "50 anos, se mulher, e 55 anos, se homem.",
+      "55 anos, se mulher, e 60 anos, se homem."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 256 da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Sobre a aposentadoria por idade híbrida (art. 48, § 3º, da Lei nº 8.213/1991), a IN 128/2022 estabelece que ela é devida:",
+    "opcoes": [
+      "independentemente de o segurado exercer atividade rural ou urbana ou de possuir qualidade de segurado ao tempo do requerimento.",
+      "somente se o segurado estiver exercendo atividade rural na data do requerimento.",
+      "somente se o segurado mantiver a qualidade de segurado na data do requerimento.",
+      "com 55 anos, se mulher, e 60 anos, se homem."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 257, caput e § 1º, da IN 128/2022: requisitos de 62 anos e 15 anos de contribuição (mulher) e 65 anos e 20 anos (homem), computando períodos de outras categorias, inclusive urbanas, independentemente da atividade exercida ou da qualidade de segurado ao tempo do requerimento ou do implemento dos requisitos."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Ao segurado filiado a partir de 14 de novembro de 2019 que comprove 25 anos de efetiva exposição a agentes prejudiciais à saúde, a aposentadoria especial será concedida, cumprida a carência, aos:",
+    "opcoes": [
+      "55 anos de idade.",
+      "60 anos de idade.",
+      "58 anos de idade.",
+      "qualquer idade, por não haver idade mínima."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 260 da IN 128/2022: 55 anos para atividade especial de 15 anos; 58 anos para 20 anos; e 60 anos para 25 anos de contribuição. É vedada a caracterização por categoria profissional ou ocupação."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Na regra de transição da aposentadoria especial por pontos (art. 262), o segurado filiado até 13/11/2019 com 25 anos de efetiva exposição deve atingir, somando idade e tempo de contribuição:",
+    "opcoes": [
+      "66 pontos.",
+      "76 pontos.",
+      "86 pontos.",
+      "96 pontos."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 262 da IN 128/2022: 66 pontos com 15 anos de efetiva exposição; 76 pontos com 20 anos; e 86 pontos com 25 anos. Idade e tempo de contribuição são apurados em dias (§ 1º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, a aposentadoria especial NÃO é devida ao:",
+    "opcoes": [
+      "segurado empregado.",
+      "trabalhador avulso.",
+      "contribuinte individual cooperado filiado a cooperativa de trabalho ou de produção, por exposição a agentes nocivos, em períodos a partir de 13/12/2002.",
+      "empregado doméstico."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 263 da IN 128/2022: a aposentadoria especial é devida somente ao empregado, ao trabalhador avulso, ao contribuinte individual por categoria profissional até 28/04/1995 e ao contribuinte individual cooperado (períodos a partir de 13/12/2002)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Para fins de concessão de aposentadoria especial, segundo a IN 128/2022:",
+    "opcoes": [
+      "somente são considerados os períodos de atividade especial, sendo vedada a conversão de tempo comum em especial.",
+      "é permitida a conversão de tempo comum em especial, com redutor.",
+      "é permitida a conversão de tempo comum em especial apenas até 28/04/1995.",
+      "podem ser somados períodos comuns, desde que haja ao menos 15 anos de atividade especial."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 264 da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "A partir de 29 de abril de 1995 (Lei nº 9.032/1995), o segurado que possuir aposentadoria especial e permanecer ou retornar ao exercício de atividade que o sujeite a agentes prejudiciais à saúde:",
+    "opcoes": [
+      "terá o benefício reduzido em 50%.",
+      "terá o benefício suspenso, observados o contraditório e a ampla defesa.",
+      "não sofre qualquer consequência, se mudar de empresa.",
+      "perde o direito à aposentadoria e a todo o tempo especial reconhecido."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 267 da IN 128/2022: é vedado permanecer ou retornar a atividade com exposição aos agentes do Anexo IV do RPS, na mesma ou em outra empresa, sob pena de suspensão do benefício (§ 1º), observados o contraditório e a ampla defesa (§ 2º); os valores indevidamente recebidos devem ser devolvidos (§ 4º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "A aposentadoria por idade da pessoa com deficiência (LC nº 142/2013), cumprida a carência, exige:",
+    "opcoes": [
+      "60 anos, se mulher, e 65, se homem, com 15 anos de contribuição com deficiência.",
+      "55 anos, se mulher, e 60, se homem, com 20 anos de contribuição com deficiência grave.",
+      "55 anos, se mulher, e 60, se homem, com 15 anos de contribuição na condição de pessoa com deficiência, independentemente do grau.",
+      "50 anos, se mulher, e 55, se homem, com 15 anos de contribuição com deficiência moderada."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 311 da IN 128/2022: exige-se também a condição de segurado com deficiência na DER ou na data da implementação dos requisitos. A carência não exige concomitância com a condição de pessoa com deficiência (§ 1º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Na aposentadoria por tempo de contribuição da pessoa com deficiência, o segurado HOMEM com deficiência MODERADA precisa comprovar, na condição de pessoa com deficiência:",
+    "opcoes": [
+      "25 anos de contribuição.",
+      "33 anos de contribuição.",
+      "24 anos de contribuição.",
+      "29 anos de contribuição."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 314 da IN 128/2022: deficiência grave, 20 anos (mulher) e 25 (homem); moderada, 24 (mulher) e 29 (homem); leve, 28 (mulher) e 33 (homem)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, o segurado aposentado de acordo com as regras da LC nº 142/2013 (pessoa com deficiência):",
+    "opcoes": [
+      "poderá permanecer na mesma atividade que exerce na condição de pessoa com deficiência ou desempenhar qualquer outra.",
+      "deverá se afastar de qualquer atividade remunerada.",
+      "só poderá exercer atividade diversa daquela que exercia.",
+      "terá o benefício suspenso se permanecer na mesma atividade."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 306 da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, a redução do tempo de contribuição da pessoa com deficiência:",
+    "opcoes": [
+      "pode ser acumulada com a redução da atividade especial no mesmo período.",
+      "não pode ser acumulada, no mesmo período contributivo, com a redução aplicada aos períodos de atividade especial.",
+      "só se aplica à deficiência grave.",
+      "pode ser convertida para fins de aposentadoria especial."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 310 da IN 128/2022. Também é vedada a conversão do tempo do segurado com deficiência para fins de aposentadoria especial (§ 2º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Na regra de transição da aposentadoria por idade para o segurado filiado até 13/11/2019 (art. 317 da IN 128/2022), o tempo de contribuição exigido é de:",
+    "opcoes": [
+      "15 anos para a mulher e 20 anos para o homem.",
+      "20 anos para ambos os sexos.",
+      "15 anos para ambos os sexos.",
+      "180 meses para a mulher e 240 meses para o homem."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 317 da IN 128/2022: 60 anos (mulher) e 65 anos (homem), e 15 anos de contribuição para ambos os sexos. A idade da mulher aumenta 6 meses por ano a partir de 1º/01/2020, até 62 anos (§ 1º). A exigência de 20 anos para o homem é da aposentadoria programada (art. 249)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Na regra de transição por pontos da aposentadoria por tempo de contribuição (art. 321 da IN 128/2022), a pontuação, acrescida de 1 ponto a cada ano a partir de 2020, tem como limite:",
+    "opcoes": [
+      "96 pontos, se mulher, e 100, se homem.",
+      "92 pontos, se mulher, e 100, se homem.",
+      "105 pontos para ambos os sexos.",
+      "100 pontos, se mulher, e 105, se homem."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 321, § 1º, da IN 128/2022: parte de 86 pontos (mulher) e 96 (homem), com 30 e 35 anos de contribuição, acrescida de 1 ponto por ano a partir de 1º/01/2020, até 100 (mulher) e 105 (homem). Os limites de 92 e 100 pontos são da regra do professor (art. 252)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Na regra de transição da aposentadoria por tempo de contribuição com idade mínima (art. 322 da IN 128/2022), a idade mínima, acrescida de 6 meses por ano a partir de 2020, chegará a:",
+    "opcoes": [
+      "62 anos, se mulher, e 65 anos, se homem.",
+      "60 anos, se mulher, e 65 anos, se homem.",
+      "57 anos, se mulher, e 60 anos, se homem.",
+      "56 anos, se mulher, e 61 anos, se homem."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 322 da IN 128/2022: exige 30 anos de contribuição (mulher) e 35 (homem) e idade de 56 (mulher) e 61 (homem) em 2019, acrescida de 6 meses a cada ano, até 62 e 65 anos."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "A regra de transição com pedágio de 50% (art. 323 da IN 128/2022) aplica-se ao segurado que, em 13 de novembro de 2019, contava com:",
+    "opcoes": [
+      "qualquer tempo de contribuição, desde que filiado até essa data.",
+      "mais de 28 anos de contribuição, se mulher, e mais de 33 anos, se homem.",
+      "mais de 25 anos de contribuição, se mulher, e mais de 30 anos, se homem.",
+      "57 anos de idade, se mulher, e 60, se homem."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 323 da IN 128/2022: além disso, exige 30/35 anos de contribuição e período adicional de 50% do tempo que faltava em 13/11/2019. A regra com idade de 57/60 anos é a do pedágio de 100% (art. 324)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Na regra de transição com pedágio de 100% da aposentadoria por tempo de contribuição (art. 324 da IN 128/2022), a idade mínima exigida é de:",
+    "opcoes": [
+      "62 anos, se mulher, e 65, se homem.",
+      "56 anos, se mulher, e 61, se homem.",
+      "57 anos, se mulher, e 60, se homem.",
+      "não há idade mínima nessa regra."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 324 da IN 128/2022: 57 anos (mulher) e 60 anos (homem), 30/35 anos de contribuição e período adicional de 100% do tempo que faltava, em 13/11/2019, para atingir o tempo mínimo."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, a doença ou lesão anterior à filiação do requerente ao RGPS:",
+    "opcoes": [
+      "confere direito à aposentadoria por incapacidade permanente, desde que cumprida a carência.",
+      "confere direito ao benefício, se o segurado tiver mais de 12 contribuições.",
+      "nunca permite a concessão de benefício por incapacidade.",
+      "não confere direito à aposentadoria por incapacidade permanente, salvo quando a incapacidade sobrevier por progressão ou agravamento dessa doença ou lesão."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 326, § 4º, da IN 128/2022. A mesma regra vale para o auxílio por incapacidade temporária (art. 335, § 1º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Sobre o acréscimo de 25% ao aposentado por incapacidade permanente que necessita de assistência permanente de outra pessoa, é correto afirmar:",
+    "opcoes": [
+      "é devido ainda que a soma ultrapasse o limite máximo do salário de contribuição, e cessa com a morte do aposentado, não se incorporando à pensão.",
+      "é limitado ao teto do RGPS.",
+      "é incorporado ao valor da pensão por morte deixada aos dependentes.",
+      "só é devido se a necessidade de assistência existir desde a concessão da aposentadoria."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 328 da IN 128/2022. Se a necessidade surgir após a concessão, o acréscimo é devido a partir da data do pedido (inciso II)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, está dispensado da revisão bienal da aposentadoria por incapacidade permanente, em regra, o aposentado:",
+    "opcoes": [
+      "que completou 50 anos de idade.",
+      "que completou 60 anos de idade.",
+      "com 10 anos de benefício, qualquer que seja a idade.",
+      "com 55 anos de idade e 10 anos de benefício."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 330, § 3º, da IN 128/2022: estão dispensados os aposentados com HIV/AIDS; após completarem 60 anos; e após 55 anos ou mais, decorridos 15 anos da concessão da aposentadoria ou do auxílio que a precedeu. A dispensa não se aplica nos casos do § 4º (ex.: retorno à atividade, pedido do acréscimo de 25%)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Verificada a recuperação da capacidade de trabalho do aposentado por incapacidade permanente, a mensalidade de recuperação é o período em que ele receberá benefício, com redução gradual do valor, por até:",
+    "opcoes": [
+      "6 meses.",
+      "12 meses.",
+      "18 meses.",
+      "24 meses."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 333, § 2º, da IN 128/2022. Durante esse período é permitido o retorno ao trabalho sem prejuízo do pagamento (§ 4º), e a mensalidade conta como tempo de contribuição (§ 5º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, o auxílio por incapacidade temporária é devido ao segurado que ficar incapacitado para o seu trabalho ou atividade habitual por:",
+    "opcoes": [
+      "mais de 30 dias consecutivos.",
+      "qualquer período, desde que comprovado por atestado.",
+      "mais de 10 dias consecutivos.",
+      "mais de 15 dias consecutivos."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 335, caput e § 4º, da IN 128/2022: a incapacidade deve ser superior a 15 dias, para segurados de todas as categorias."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Para o segurado empregado (exceto doméstico) que requer o auxílio por incapacidade temporária até o 30º dia do afastamento, a DIB será fixada, em regra:",
+    "opcoes": [
+      "no 16º dia do afastamento da atividade.",
+      "na data do afastamento.",
+      "na data de entrada do requerimento.",
+      "no 31º dia do afastamento."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 336, I, a, da IN 128/2022 (se a DII for posterior ao 16º dia, a DIB será na DII). Se requerido após 30 dias do afastamento, a DIB será na DER (alínea b)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, para fatos geradores a partir de 18/01/2019, tem direito ao auxílio por incapacidade temporária o segurado recluso:",
+    "opcoes": [
+      "em regime fechado, desde que contribua como facultativo.",
+      "em cumprimento de pena em regime aberto ou semiaberto.",
+      "em regime fechado, se a incapacidade decorrer de acidente do trabalho.",
+      "em qualquer regime, desde que cumprida a carência."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 338, caput e § 5º, da IN 128/2022: não é devido ao recluso em regime fechado; o recluso em regime aberto ou semiaberto tem direito. Quem já recebia o benefício ao ser preso em regime fechado tem-no suspenso por até 60 dias e depois cessado (§§ 1º e 2º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, um novo requerimento de benefício por incapacidade somente poderá ser realizado após:",
+    "opcoes": [
+      "15 dias da data de cessação do benefício.",
+      "60 dias da data de realização do exame.",
+      "30 dias contados da data de realização do exame, da DCB ou da data de cessação administrativa, conforme o caso.",
+      "90 dias da data de cessação do benefício."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 346 da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Em novo requerimento, se a perícia concluir que se trata da mesma espécie de benefício, decorrente da mesma causa de incapacidade, com DIB fixada até 60 dias da DCB do benefício anterior, segundo a IN 128/2022:",
+    "opcoes": [
+      "será concedido novo benefício, com nova carência.",
+      "será concedido novo benefício, com DIB na DER.",
+      "o pedido será arquivado sem análise.",
+      "o novo pedido será indeferido e o benefício anterior restabelecido, descontados os dias trabalhados."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 347 da IN 128/2022: a DIP será fixada no dia seguinte ao da cessação do benefício anterior, e a empresa fica desobrigada do pagamento dos 15 primeiros dias do novo afastamento (parágrafo único)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, NÃO tem direito ao auxílio-acidente o:",
+    "opcoes": [
+      "contribuinte individual.",
+      "empregado doméstico, para fatos geradores a partir de 02/06/2015.",
+      "trabalhador avulso.",
+      "segurado especial."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 352, caput e § 9º, da IN 128/2022: o auxílio-acidente é devido ao empregado (inclusive o doméstico, para fatos a partir de 02/06/2015), ao trabalhador avulso e ao segurado especial; não é devido ao contribuinte individual nem ao facultativo."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Quando precedido de auxílio por incapacidade temporária, o auxílio-acidente terá sua data de início fixada, segundo a IN 128/2022:",
+    "opcoes": [
+      "na data do acidente.",
+      "no dia seguinte à data da cessação do auxílio por incapacidade temporária.",
+      "na data de entrada do requerimento.",
+      "na data da consolidação das lesões fixada pela perícia."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 352, § 6º, da IN 128/2022: no dia seguinte à cessação do auxílio por incapacidade temporária, quando precedido dele; na DER, quando não precedido."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, o auxílio-acidente será devido até:",
+    "opcoes": [
+      "o segurado completar 65 anos de idade.",
+      "a cessação da redução da capacidade de trabalho, verificada em perícia periódica.",
+      "a véspera do início de qualquer aposentadoria, a data da emissão da CTC ou a data do óbito do segurado.",
+      "10 anos após a sua concessão."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 355 da IN 128/2022, observadas as hipóteses de acumulação permitida. É vedada a acumulação de dois ou mais auxílios-acidente, podendo o segurado optar pelo mais vantajoso (§ 3º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Em caso de parto, o salário-maternidade (120 dias) poderá ter início na data do afastamento se a segurada tiver se afastado até quantos dias antes do nascimento?",
+    "opcoes": [
+      "15 dias.",
+      "30 dias.",
+      "60 dias.",
+      "28 dias."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 358, I, da IN 128/2022: exceto para segurados em período de manutenção da qualidade de segurado, para os quais o benefício é devido a partir do nascimento."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Em caso de aborto não criminoso, comprovado mediante atestado médico, a segurada terá direito ao salário-maternidade correspondente a:",
+    "opcoes": [
+      "2 semanas, a partir da data do aborto.",
+      "120 dias.",
+      "30 dias.",
+      "4 semanas."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 358, § 1º, da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, o salário-maternidade poderá ser requerido no prazo de:",
+    "opcoes": [
+      "90 dias, a contar do parto.",
+      "5 anos, a contar da data do fato gerador.",
+      "1 ano, a contar do fato gerador.",
+      "120 dias, a contar do afastamento."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 357, § 5º, da IN 128/2022, exceto no caso do cônjuge ou companheiro sobrevivente, que deve requerer até o último dia do prazo do salário-maternidade originário (art. 360, § 5º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "No caso de falecimento do segurado que fazia jus ao salário-maternidade, o benefício será pago ao cônjuge ou companheiro sobrevivente que tenha qualidade de segurado e carência. Segundo a IN 128/2022, essa regra NÃO se aplica:",
+    "opcoes": [
+      "à adoção.",
+      "à guarda judicial para fins de adoção.",
+      "ao aborto não criminoso.",
+      "ao parto."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 360, § 2º, da IN 128/2022. A regra também não se aplica em caso de falecimento ou abandono do filho, ou de perda ou destituição do poder familiar (§ 3º). O benefício é pago pelo tempo restante (§ 4º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, o salário-família, pago por filho, enteado ou menor tutelado de até 14 anos ou inválido de qualquer idade, é devido:",
+    "opcoes": [
+      "a todos os segurados, inclusive o contribuinte individual.",
+      "somente ao segurado empregado.",
+      "ao segurado especial e ao facultativo de baixa renda.",
+      "ao segurado empregado, ao trabalhador avulso e ao empregado doméstico (este para requerimentos a partir de 02/06/2015)."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 362, I, da IN 128/2022. Também é exigido que o salário de contribuição seja inferior ou igual ao limite fixado em Portaria (inciso II)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Quando o pai e a mãe são segurados empregados, inclusive domésticos, ou trabalhadores avulsos, segundo a IN 128/2022:",
+    "opcoes": [
+      "ambos têm direito ao salário-família.",
+      "apenas o de menor salário tem direito ao salário-família.",
+      "apenas a mãe tem direito ao salário-família.",
+      "o salário-família é dividido entre os dois."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 362, § 3º, da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, o direito ao salário-família cessa automaticamente, entre outras hipóteses:",
+    "opcoes": [
+      "quando o filho completar 18 anos, salvo se estudante.",
+      "pelo desemprego do segurado.",
+      "quando o segurado passar a receber auxílio por incapacidade temporária.",
+      "quando o filho deixar de frequentar a escola por um mês."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 364, IV, da IN 128/2022. Também cessa pela morte do filho, ao completar 14 anos (salvo se inválido) ou pela recuperação da capacidade do filho inválido. O segurado em gozo de auxílio por incapacidade temporária mantém o direito (art. 362, § 2º, I)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, a legislação aplicada à concessão da pensão por morte é aquela em vigor:",
+    "opcoes": [
+      "na data do requerimento.",
+      "na data da concessão.",
+      "na data do óbito do segurado, independentemente da data do requerimento.",
+      "na data da habilitação do último dependente."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 365, § 1º, da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Para óbitos a partir de 18/01/2019, a pensão por morte terá efeitos financeiros desde a data do óbito quando requerida em até:",
+    "opcoes": [
+      "30 dias do óbito, para todos os dependentes.",
+      "1 ano do óbito, para os menores de 21 anos.",
+      "90 dias do óbito, para todos os dependentes.",
+      "180 dias do óbito, para o dependente menor de 16 anos, e 90 dias, para os demais."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 369 da IN 128/2022. Após esses prazos, a DIP é fixada na data do requerimento. Dependentes inválidos ou com deficiência equiparam-se aos maiores de 16 anos para esse fim (§ 1º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Para óbitos ocorridos a partir de 14 de novembro de 2019, havendo mais de um pensionista, segundo a IN 128/2022:",
+    "opcoes": [
+      "as cotas individuais cessadas não serão revertidas aos demais dependentes.",
+      "as cotas individuais cessadas serão revertidas aos demais dependentes.",
+      "as cotas cessadas serão revertidas apenas ao cônjuge.",
+      "as cotas cessadas serão revertidas apenas aos filhos menores."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 371, I, da IN 128/2022. Para óbitos até 13/11/2019, as cotas cessadas são revertidas aos demais dependentes (inciso II)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Para óbito a partir de 1º/03/2015, a cota da pensão por morte do cônjuge ou companheiro durará apenas 4 meses se o segurado não tiver vertido 18 contribuições ou se o casamento ou união estável tiver menos de 2 anos. Essa regra NÃO se aplica quando:",
+    "opcoes": [
+      "o cônjuge tiver mais de 44 anos.",
+      "o óbito decorrer de acidente de qualquer natureza ou de doença profissional ou do trabalho.",
+      "o casal tiver filhos menores de 21 anos.",
+      "o segurado estiver em período de graça."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 375, I e § 2º, da IN 128/2022. Também não é necessária a apuração das 18 contribuições se o instituidor estava aposentado, exceto por incapacidade permanente (§ 3º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Na pensão provisória por morte presumida em razão de desaparecimento do segurado por catástrofe, acidente ou desastre, verificado o reaparecimento do segurado, segundo a IN 128/2022:",
+    "opcoes": [
+      "a pensão é mantida até o fim do prazo previsto.",
+      "os dependentes devem devolver todos os valores recebidos.",
+      "o pagamento cessa imediatamente, ficando os dependentes desobrigados da reposição dos valores, salvo má-fé.",
+      "a pensão é convertida em auxílio-reclusão."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 377, parágrafo único, da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Para fatos geradores a partir de 18/01/2019, NÃO cabe auxílio-reclusão aos dependentes do segurado que:",
+    "opcoes": [
+      "esteja em prisão preventiva.",
+      "esteja em prisão temporária.",
+      "cumpra pena em regime fechado com monitoramento eletrônico.",
+      "cumpra pena em regime semiaberto ou aberto, ou esteja em livramento condicional."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 382, caput e §§ 2º e 3º, da IN 128/2022: considera-se pena privativa de liberdade a cumprida em regime fechado e a prisão provisória, preventiva ou temporária. A prisão domiciliar ou o monitoramento eletrônico não afastam o benefício se o regime for o fechado."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Para o auxílio-reclusão, considera-se segurado de baixa renda aquele cuja renda mensal bruta, apurada pela média dos salários de contribuição dos:",
+    "opcoes": [
+      "12 meses anteriores ao mês do recolhimento à prisão, não supere o valor fixado em Portaria vigente na data da prisão.",
+      "3 meses anteriores à prisão, não supere um salário mínimo.",
+      "24 meses anteriores à prisão, não supere dois salários mínimos.",
+      "últimos 36 meses, não supere o teto do RGPS."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 383, § 2º, da IN 128/2022. Competências com salário de contribuição abaixo do mínimo mensal não entram nesse cálculo (§ 7º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, quando não houver salário de contribuição no período de 12 meses anteriores à prisão, o segurado recluso:",
+    "opcoes": [
+      "não terá direito ao auxílio-reclusão por falta de renda.",
+      "será considerado de baixa renda.",
+      "terá a renda calculada com base no último salário de contribuição existente.",
+      "terá a renda presumida igual ao teto do RGPS."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 383, § 5º, da IN 128/2022. Se houver menos de 12 salários de contribuição no período, considera-se a média aritmética simples dos existentes (§ 6º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Se o casamento do segurado ocorrer após o seu recolhimento à prisão, segundo a IN 128/2022, o auxílio-reclusão ao cônjuge:",
+    "opcoes": [
+      "será devido a partir da data do casamento.",
+      "será devido desde a data da prisão.",
+      "não será devido, salvo se comprovada união estável anterior à reclusão.",
+      "será devido apenas se houver filhos do casal."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 389 da IN 128/2022: a condição de dependente foi estabelecida após o fato gerador; mas, comprovada a união estável antes da reclusão, o benefício é devido ainda que o casamento seja posterior (parágrafo único)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, para a manutenção do auxílio-reclusão (enquanto não houver acesso à base de dados do CNJ), deve ser apresentada prova de permanência carcerária a cada:",
+    "opcoes": [
+      "30 dias.",
+      "6 meses.",
+      "12 meses.",
+      "90 dias."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 390 da IN 128/2022: atestado ou declaração do estabelecimento prisional, ou certidão judicial, a cada 90 dias. A falta do atestado trimestral suspende o benefício (art. 391, I)."
+  }
+]
