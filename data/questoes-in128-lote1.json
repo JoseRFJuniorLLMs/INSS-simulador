@@ -1,0 +1,602 @@
+[
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN PRES/INSS nº 128/2022, filiação é:",
+    "opcoes": [
+      "o ato pelo qual a pessoa física é cadastrada no RGPS mediante comprovação dos dados pessoais.",
+      "o vínculo que se estabelece entre a Previdência Social e as pessoas que para ela contribuem, do qual decorrem direitos e obrigações.",
+      "a condição atribuída exclusivamente a quem está em gozo de benefício previdenciário.",
+      "o registro do trabalhador no CNIS feito exclusivamente pelo empregador."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 2º da IN 128/2022: filiação é o vínculo que se estabelece entre a Previdência Social e as pessoas que para ela contribuem, do qual decorrem direitos e obrigações. O cadastro mediante comprovação dos dados pessoais é o conceito de inscrição (art. 8º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "De acordo com a IN 128/2022, o exercício de atividade prestada de forma gratuita ou o serviço voluntário (Lei nº 9.608/1998):",
+    "opcoes": [
+      "gera filiação obrigatória ao RGPS como contribuinte individual.",
+      "gera filiação obrigatória ao RGPS como empregado, se houver habitualidade.",
+      "gera filiação automática ao RGPS como segurado facultativo.",
+      "não gera filiação obrigatória ao RGPS."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 2º, § 2º, da IN 128/2022: não gera filiação obrigatória ao RGPS o exercício de atividade prestada de forma gratuita ou o serviço voluntário, nos termos da Lei nº 9.608/1998."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Conforme a IN 128/2022, o segurado que exercer mais de uma atividade remunerada sujeita ao RGPS:",
+    "opcoes": [
+      "é obrigatoriamente filiado em relação a cada uma dessas atividades.",
+      "é filiado apenas em relação à atividade de maior remuneração.",
+      "pode escolher uma das atividades para fins de filiação.",
+      "é filiado apenas em relação à atividade iniciada primeiro."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 3º, § 2º, da IN 128/2022: o segurado que exercer mais de uma atividade remunerada sujeita ao RGPS é obrigatoriamente filiado em relação a cada uma dessas atividades."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Um aposentado por regime próprio de previdência (RPPS) passa a exercer atividade abrangida pelo RGPS. Segundo a IN 128/2022, ele:",
+    "opcoes": [
+      "fica dispensado de contribuir, por já ser aposentado.",
+      "pode apenas se filiar como segurado facultativo.",
+      "é segurado obrigatório em relação a essa atividade, sujeito às contribuições para o custeio da Seguridade Social.",
+      "só seria segurado obrigatório se a aposentadoria tivesse sido concedida pelo RGPS."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 3º, § 3º, da IN 128/2022: o aposentado, inclusive por outro regime de Previdência Social, que exercer atividade abrangida pelo RGPS é segurado obrigatório em relação a essa atividade, ficando sujeito às contribuições para o custeio da Seguridade Social."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Para o segurado facultativo, a filiação à Previdência Social decorre, segundo a IN 128/2022:",
+    "opcoes": [
+      "automaticamente do exercício de atividade remunerada.",
+      "de inscrição formalizada, com o pagamento da primeira contribuição sem atraso.",
+      "apenas da inscrição no CNIS, independentemente de qualquer pagamento.",
+      "do pagamento de qualquer contribuição, ainda que em atraso."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 4º, parágrafo único, da IN 128/2022. Para os segurados obrigatórios, a filiação decorre automaticamente do exercício de atividade remunerada (art. 3º, § 1º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, a partir de 16 de dezembro de 1998 (vigência da EC nº 20), o limite mínimo de idade para ingresso no RGPS é de:",
+    "opcoes": [
+      "14 anos, exceto para o menor aprendiz, que é de 12 anos.",
+      "18 anos, exceto para o menor aprendiz, que é de 16 anos.",
+      "12 anos para todas as categorias.",
+      "16 anos, exceto para o menor aprendiz, que é de 14 anos."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 5º, IV, da IN 128/2022. A regra de 14 anos (12 para o menor aprendiz) valeu de 5/10/1988 a 15/12/1998 (art. 5º, III)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Quanto ao limite máximo de idade para ingresso no RGPS, a IN 128/2022 estabelece que, a partir de 25 de julho de 1991:",
+    "opcoes": [
+      "não há limite máximo de idade para o ingresso no RGPS.",
+      "o limite máximo é de 70 anos.",
+      "o limite máximo é de 65 anos para homens e 62 para mulheres.",
+      "há limite máximo de idade apenas para o segurado facultativo."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 5º, parágrafo único, da IN 128/2022: a partir de 25/07/1991, data da publicação da Lei nº 8.213/1991, não há limite máximo de idade para o ingresso no RGPS."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Para fins previdenciários, segundo a IN 128/2022, a caracterização do trabalho como urbano ou rural depende:",
+    "opcoes": [
+      "da natureza da atividade do empregador.",
+      "do local de residência do segurado.",
+      "da natureza das atividades efetivamente exercidas pelo segurado.",
+      "do enquadramento sindical da empresa."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 6º da IN 128/2022: a caracterização do trabalho como urbano ou rural depende da natureza das atividades efetivamente exercidas pelos segurados obrigatórios e não da natureza da atividade do seu empregador."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Um motorista com habilitação profissional trabalha para um empregador rural. Segundo a IN 128/2022, ele será considerado filiado ao regime:",
+    "opcoes": [
+      "rural, por prestar serviço a empregador rural.",
+      "urbano, como empregado ou contribuinte individual, conforme o caso.",
+      "rural, na condição de segurado especial.",
+      "urbano, somente se residir em área urbana."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 6º, parágrafo único, II, da IN 128/2022: o motorista com habilitação profissional e o tratorista são considerados filiados ao regime urbano (empregado ou contribuinte individual, conforme o caso), ainda que trabalhem para empregador rural."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, não será observada idade mínima para o cadastramento do não filiado, EXCETO para:",
+    "opcoes": [
+      "o dependente e o pensionista.",
+      "o menor aprendiz.",
+      "o segurado facultativo.",
+      "o representante legal e o procurador."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 7º, parágrafo único, da IN 128/2022. Não filiado é todo aquele que não possui forma de filiação obrigatória ou facultativa ao RGPS, mas se relaciona com a Previdência Social (art. 7º, caput)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "De acordo com a IN 128/2022, a inscrição do trabalhador avulso é feita:",
+    "opcoes": [
+      "pelo cadastramento e registro no OGMO (portuários) ou no sindicato (não portuários).",
+      "por ato próprio, exclusivamente pelo Meu INSS.",
+      "pelo tomador de serviço, mediante anotação na Carteira de Trabalho.",
+      "pela cooperativa de trabalho a que estiver associado."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 8º, II, da IN 128/2022: a inscrição do trabalhador avulso é feita pelo cadastramento e registro no Órgão Gestor de Mão de Obra (OGMO), no caso dos portuários, ou no sindicato, no caso de não portuário; a partir da obrigatoriedade do eSocial, por cadastramento e registro eletrônico nesse sistema."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, NÃO é admitida a inscrição após a morte (post mortem) do:",
+    "opcoes": [
+      "segurado especial e do empregado doméstico.",
+      "segurado especial e do segurado facultativo.",
+      "contribuinte individual e do segurado facultativo.",
+      "segurado especial e do contribuinte individual."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 8º, § 11, da IN 128/2022. Já a inscrição post mortem do segurado especial é admitida, presentes os pressupostos da filiação (art. 8º, § 9º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Conforme a IN 128/2022, o número do CPF é suficiente e substitutivo para a apresentação do NIT/PIS/Pasep/NIS desde que:",
+    "opcoes": [
+      "o segurado tenha mais de 120 contribuições registradas no CNIS.",
+      "a inscrição existente no CNIS contenha o número do CPF validado com a base da Receita Federal.",
+      "o segurado apresente também a Carteira de Trabalho original.",
+      "o segurado esteja inscrito como contribuinte individual."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 8º, § 8º, da IN 128/2022: o CPF é suficiente e substitutivo para a apresentação do NIT/PIS/Pasep/NIS, desde que a inscrição existente no CNIS contenha o número do CPF validado com a base da Secretaria Especial da Receita Federal do Brasil."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Um segurado que já possui NIT altera sua categoria profissional de empregado para contribuinte individual. Segundo a IN 128/2022:",
+    "opcoes": [
+      "deverá receber um novo NIT, vinculado à nova categoria.",
+      "deverá substituir o NIT pelo número do PIS.",
+      "terá o NIT cancelado e passará a usar apenas o CPF.",
+      "não caberá atribuição de novo número de inscrição."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 8º, § 7º, da IN 128/2022: não caberá atribuição de novo número de inscrição se o segurado já possuir NIT/PIS/Pasep/NIS, ainda que seja efetuada alteração de categoria profissional."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, a partir de 31 de dezembro de 2008 (Decreto nº 6.722), os dados do CNIS relativos a atividade, vínculos, remunerações e contribuições:",
+    "opcoes": [
+      "valem, a qualquer tempo, como prova de filiação, tempo de contribuição e salários de contribuição.",
+      "só valem como prova após homologação por servidor do INSS.",
+      "valem como prova apenas para períodos posteriores a 2008.",
+      "só valem como prova se ratificados pelo empregador."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 10 da IN 128/2022. O INSS pode solicitar documentos quando faltarem informações no CNIS ou houver dúvida sobre a regularidade dos dados (art. 11)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Sobre a filiação do segurado facultativo, a IN 128/2022 estabelece que ela:",
+    "opcoes": [
+      "pode retroagir até 5 anos, mediante pagamento das contribuições com juros e multa.",
+      "permite o recolhimento de competências anteriores à inscrição, desde que comprovada a renda.",
+      "gera efeito somente a partir da inscrição e do primeiro recolhimento sem atraso, não podendo retroagir.",
+      "retroage à data do requerimento do primeiro benefício."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 107, caput, da IN 128/2022: a filiação do facultativo não pode retroagir nem permite o pagamento de contribuições relativas a competências anteriores à data da inscrição. Após a inscrição, ele só pode recolher em atraso se não tiver perdido a qualidade de segurado (§ 1º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, pode filiar-se ao RGPS como segurado facultativo:",
+    "opcoes": [
+      "o servidor público aposentado, qualquer que seja o seu regime.",
+      "o síndico de condomínio, desde que não remunerado.",
+      "o servidor público federal efetivo participante de RPPS, durante afastamento sem vencimentos.",
+      "quem iniciou atividade de filiação obrigatória, dentro do mesmo mês de início dessa atividade."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 107, § 2º, II, da IN 128/2022. As demais hipóteses são vedadas pelo § 5º do art. 107: servidor público aposentado (inciso II); participante de RPPS, inclusive o servidor federal efetivo afastado sem vencimentos a partir de 15/05/2003 (inciso III, c); e filiação no mesmo mês em que iniciar ou cessar atividade de filiação obrigatória (inciso I)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Para a contribuição de 5% do segurado facultativo sem renda própria que se dedica exclusivamente ao trabalho doméstico em sua residência, considera-se de baixa renda, segundo a IN 128/2022, a família inscrita no CadÚnico com renda mensal de até:",
+    "opcoes": [
+      "1/4 do salário mínimo por pessoa.",
+      "meio salário mínimo por pessoa.",
+      "3 salários mínimos.",
+      "2 salários mínimos."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 107, § 2º, XIV, b, da IN 128/2022. As informações do CadÚnico devem ser atualizadas sempre que houver mudança na situação da família ou, no máximo, a cada 2 anos (alínea d)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "É vedada a filiação como segurado facultativo dentro do mesmo mês em que cessar o pagamento de benefício previdenciário, ressalvados, segundo a IN 128/2022, os benefícios de:",
+    "opcoes": [
+      "pensão por morte e auxílio-reclusão.",
+      "salário-maternidade e auxílio-acidente.",
+      "aposentadoria por idade e pensão por morte.",
+      "auxílio por incapacidade temporária e auxílio-reclusão."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 107, § 5º, I, da IN 128/2022: é vedada a filiação como facultativo dentro do mesmo mês em que iniciar ou cessar o exercício de atividade de filiação obrigatória ou pagamento de benefício previdenciário, ressalvadas as hipóteses de pensão por morte e auxílio-reclusão."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, NÃO integra o grupo familiar do segurado especial:",
+    "opcoes": [
+      "o cônjuge que comprove participação ativa nas atividades rurais do grupo.",
+      "o filho solteiro maior de 16 anos que comprove participação ativa nas atividades rurais.",
+      "o genro que trabalha na mesma propriedade.",
+      "o companheiro, inclusive homoafetivo, que comprove participação ativa nas atividades rurais."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 109, § 1º, I e IV, da IN 128/2022: não integram o grupo familiar os filhos casados, separados, divorciados, viúvos ou que estão ou estiveram em união estável, os irmãos, os genros e as noras, os sogros, os tios, os sobrinhos, os primos, os netos e os afins."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, o auxílio eventual de terceiros, admitido na atividade do segurado especial, é aquele exercido:",
+    "opcoes": [
+      "por empregados permanentes, desde que em número reduzido.",
+      "ocasionalmente, em condições de mútua colaboração, sem subordinação nem remuneração.",
+      "por parentes até o terceiro grau, mediante remuneração.",
+      "por trabalhadores com vínculo empregatício registrado no eSocial."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 109, § 2º, da IN 128/2022: auxílio eventual de terceiros é aquele exercido ocasionalmente, em condições de mútua colaboração, não existindo subordinação nem remuneração."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Para período de atividade a partir de 23 de junho de 2008 (Lei nº 11.718/2008), o enquadramento do produtor rural como segurado especial está condicionado à atividade agropecuária em área de até:",
+    "opcoes": [
+      "quatro módulos fiscais.",
+      "dois módulos fiscais.",
+      "seis módulos fiscais.",
+      "quinze módulos fiscais."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 110, § 2º, da IN 128/2022. Havendo mais de uma propriedade, somam-se os módulos fiscais de todas (§ 3º). Períodos anteriores a 23/06/2008 são analisados independentemente do tamanho da propriedade (§ 8º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, os períodos de atividade do segurado especial anteriores a 23 de junho de 2008 devem ser analisados:",
+    "opcoes": [
+      "considerando o limite de quatro módulos fiscais.",
+      "considerando o limite de dois módulos fiscais.",
+      "apenas se a propriedade estiver registrada no INCRA.",
+      "independentemente do tamanho da propriedade."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 110, § 8º, da IN 128/2022: a delimitação em quatro módulos fiscais vale a partir de 23/06/2008 (Lei nº 11.718/2008); os períodos anteriores devem ser analisados independentemente do tamanho da propriedade."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Considera-se, segundo a IN 128/2022, que o segurado especial reside em aglomerado urbano ou rural próximo quando reside:",
+    "opcoes": [
+      "a até 50 km do local da atividade rural.",
+      "no mesmo município ou em município contíguo àquele em que desenvolve a atividade rural.",
+      "no mesmo estado em que desenvolve a atividade rural.",
+      "em qualquer município da mesma microrregião."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 110, § 1º, da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Por força de decisão judicial em Ação Civil Pública, deixou de ser considerado segurado especial, a partir de 16 de janeiro de 2020, o requerente cuja forma de ocupação é a de:",
+    "opcoes": [
+      "comodatário.",
+      "assentado.",
+      "acampado.",
+      "meeiro."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 110, § 6º, da IN 128/2022. Permanecem válidos, para todos os fins, os períodos com essa forma de ocupação reconhecidos até 16/01/2020."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, a constatação de que o pescador artesanal teve seu registro no Registro Geral da Atividade Pesqueira (RGP) suspenso ou cancelado:",
+    "opcoes": [
+      "não é, por si só, suficiente para descaracterizar a condição de segurado especial.",
+      "descaracteriza automaticamente a condição de segurado especial.",
+      "descaracteriza a condição de segurado especial para todos os períodos anteriores.",
+      "faz o pescador passar à categoria de contribuinte individual."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 111, § 4º, da IN 128/2022: não há como afirmar que houve necessariamente a suspensão das atividades, devendo a análise continuar com base nos documentos e registros do processo. O cadastro no RGP é exigido para período trabalhado a partir de 31/03/2015 (§ 1º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, NÃO descaracteriza a condição de segurado especial a exploração da atividade turística da propriedade rural, inclusive com hospedagem, por:",
+    "opcoes": [
+      "até 60 dias ao ano.",
+      "até 90 dias ao ano.",
+      "até 180 dias ao ano.",
+      "não mais de 120 dias ao ano."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 112, II, da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "O grupo familiar do segurado especial pode contratar trabalhadores por prazo determinado sem perder essa condição, segundo a IN 128/2022, à razão de, no máximo:",
+    "opcoes": [
+      "60 pessoas/dia no ano civil.",
+      "120 pessoas/dia no ano civil, em períodos corridos ou intercalados.",
+      "2 empregados permanentes.",
+      "180 pessoas/dia no ano civil."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 112, VIII, da IN 128/2022. Também pode ser por tempo equivalente em horas de trabalho (8 horas/dia e 44 horas/semana), sem computar o período de afastamento por auxílio por incapacidade temporária."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, o recebimento do Benefício de Prestação Continuada (BPC/LOAS) por um membro do grupo familiar do segurado especial:",
+    "opcoes": [
+      "descaracteriza todo o grupo familiar.",
+      "não descaracteriza ninguém, por ser benefício assistencial.",
+      "descaracteriza somente o respectivo beneficiário.",
+      "descaracteriza apenas o titular do grupo familiar."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 112, § 3º, da IN 128/2022: o recebimento do BPC (Lei nº 8.742/1993 - LOAS) descaracteriza somente o respectivo beneficiário."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, NÃO descaracteriza a condição de segurado especial a outorga, por contrato escrito de parceria, meação ou comodato, de até qual percentual do imóvel rural de até quatro módulos fiscais, desde que outorgante e outorgado continuem a exercer a atividade?",
+    "opcoes": [
+      "50%",
+      "25%",
+      "30%",
+      "75%"
+    ],
+    "correta": 0,
+    "explicacao": "Art. 112, I, da IN 128/2022. Exceder esses limites exclui da categoria a contar do 1º dia do mês da ocorrência (art. 113, I, b)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, NÃO se considera segurado especial:",
+    "opcoes": [
+      "o meeiro que explora a terra em regime de economia familiar.",
+      "o comodatário que explora a terra em regime de economia familiar.",
+      "o pescador artesanal que não utiliza embarcação.",
+      "o arrendador de imóvel rural ou de embarcação."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 114 da IN 128/2022. Já o meeiro e o comodatário (assim como o arrendatário) podem ser produtores rurais segurados especiais (art. 110), e o pescador artesanal sem embarcação também (art. 111, I, a)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, o recebimento de pensão por morte pelo segurado especial NÃO o descaracteriza, desde que:",
+    "opcoes": [
+      "a pensão tenha sido concedida há mais de 5 anos.",
+      "o valor do benefício não supere o do salário mínimo vigente, considerada a cota individual quando houver mais de um dependente.",
+      "o benefício seja recebido por, no máximo, 12 meses.",
+      "o valor do benefício não supere dois salários mínimos."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 112, IX, a, e § 1º, da IN 128/2022: a pensão por morte, o auxílio-acidente ou o auxílio-reclusão não descaracterizam enquanto o valor não superar o salário mínimo vigente; se a pensão for paga a mais de um dependente, considera-se a cota individual."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, os dependentes cuja dependência econômica é presumida (inciso I do art. 178) são:",
+    "opcoes": [
+      "os pais e o irmão não emancipado menor de 21 anos.",
+      "o cônjuge, o companheiro e os pais.",
+      "o cônjuge, a companheira, o companheiro e o filho não emancipado menor de 21 anos ou inválido ou com deficiência.",
+      "o filho e o irmão não emancipados, ambos menores de 21 anos."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 178, I e § 1º, da IN 128/2022: a dependência econômica dos dependentes do inciso I (cônjuge, companheira, companheiro e filho não emancipado menor de 21 anos ou inválido ou com deficiência intelectual, mental ou grave) é presumida; a dos pais e do irmão deve ser comprovada."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, equiparam-se a filho, desde que comprovada a dependência econômica:",
+    "opcoes": [
+      "o enteado e o menor tutelado.",
+      "o neto e o sobrinho.",
+      "o enteado e o menor sob guarda.",
+      "o menor sob guarda e o menor tutelado."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 178, § 7º, da IN 128/2022: equiparam-se a filho o enteado e o menor tutelado, exclusivamente, desde que comprovada a dependência econômica e apresentada a declaração de não emancipação, entre outros requisitos."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, a dependência econômica para fins previdenciários:",
+    "opcoes": [
+      "deve ser sempre total e permanente.",
+      "pode ser parcial, desde que temporária.",
+      "deve ser total, podendo ser temporária.",
+      "pode ser parcial ou total, devendo, no entanto, ser permanente."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 178, § 2º, da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, não é possível o reconhecimento da união estável, nem de seus efeitos previdenciários, quando um ou ambos os pretensos companheiros forem menores de:",
+    "opcoes": [
+      "18 anos.",
+      "16 anos.",
+      "21 anos.",
+      "14 anos."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 179, § 2º, da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Para a comprovação de união estável e de dependência econômica, a IN 128/2022 exige:",
+    "opcoes": [
+      "uma prova material, admitida a prova exclusivamente testemunhal.",
+      "três provas materiais, qualquer que seja a data em que foram produzidas.",
+      "duas provas materiais contemporâneas, sendo ao menos uma produzida até 24 meses antes do fato gerador.",
+      "duas provas materiais produzidas nos 12 meses anteriores ao fato gerador."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 180 da IN 128/2022. Não se admite prova exclusivamente testemunhal, salvo força maior ou caso fortuito. Se houver um único documento no período de 24 meses, a comprovação pode ser suprida por justificação administrativa (parágrafo único)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, NÃO acarreta a perda da qualidade de dependente do filho maior de 16 e menor de 21 anos:",
+    "opcoes": [
+      "a relação de emprego em empresa privada.",
+      "o casamento.",
+      "o início do exercício de emprego público efetivo.",
+      "a emancipação concedida pelos pais por instrumento público."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 181, §§ 3º e 9º, da IN 128/2022: casamento, emprego público efetivo e emancipação geram a perda antes dos 21 anos; já a relação de emprego que não seja público efetivo (ou constituir estabelecimento civil ou comercial) não gera a perda, por ausência de definição legal de economia própria."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, o menor de 21 anos que presta serviço militar, obrigatório ou voluntário:",
+    "opcoes": [
+      "perde a qualidade de dependente durante o serviço militar.",
+      "perde a qualidade de dependente apenas se o serviço for voluntário.",
+      "mantém a qualidade de dependente apenas se o serviço for obrigatório.",
+      "tem assegurada a qualidade de dependente durante o período de serviço militar."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 181, § 8º, da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, será excluído definitivamente da condição de dependente quem for condenado, com trânsito em julgado, como autor, coautor ou partícipe de homicídio doloso (ou tentativa) contra o segurado, ressalvados:",
+    "opcoes": [
+      "os filhos menores de 21 anos.",
+      "os absolutamente incapazes e os inimputáveis.",
+      "o cônjuge e o companheiro.",
+      "os dependentes que recebiam pensão alimentícia."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 181, § 7º, da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, mantém a qualidade de segurado, sem limite de prazo, quem estiver em gozo de benefício, EXCETO na hipótese de recebimento de:",
+    "opcoes": [
+      "salário-maternidade.",
+      "auxílio por incapacidade temporária.",
+      "auxílio-acidente e auxílio-suplementar.",
+      "aposentadoria por incapacidade permanente."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 184, I, da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, o período de graça do segurado facultativo, após a cessação das contribuições, é de até:",
+    "opcoes": [
+      "6 meses.",
+      "3 meses.",
+      "12 meses.",
+      "24 meses."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 184, VI, da IN 128/2022. Para o segurado obrigatório que deixa de exercer atividade remunerada, o prazo é de até 12 meses (inciso II)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, o segurado incorporado às Forças Armadas para prestar serviço militar mantém a qualidade de segurado até:",
+    "opcoes": [
+      "12 meses após o licenciamento.",
+      "6 meses após o licenciamento.",
+      "24 meses após o licenciamento.",
+      "3 meses após o licenciamento."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 184, V, da IN 128/2022. Para o segurado detido ou recluso, o prazo é de até 12 meses após o livramento (inciso IV)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Um segurado empregado com mais de 120 contribuições mensais sem interrupção que acarretasse perda da qualidade de segurado é dispensado e comprova o desemprego pelo recebimento de seguro-desemprego. Segundo a IN 128/2022, seu período de graça pode chegar a até:",
+    "opcoes": [
+      "12 meses.",
+      "24 meses.",
+      "36 meses.",
+      "48 meses."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 184, II, §§ 4º e 5º, da IN 128/2022: 12 meses (regra) + 12 meses (mais de 120 contribuições sem perda da qualidade) + 12 meses (desemprego comprovado pelo SINE ou seguro-desemprego). Os §§ 4º e 5º aplicam-se a todas as categorias de segurados obrigatórios (§ 10)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, o período de graça nas hipóteses dos incisos II a VI do art. 184 é contado:",
+    "opcoes": [
+      "a partir da data exata da ocorrência.",
+      "a partir do primeiro dia do mês seguinte ao das ocorrências.",
+      "a partir do dia 15 do mês seguinte ao das ocorrências.",
+      "a partir da data do requerimento do benefício."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 184, § 1º, da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo o art. 185, § 2º, da IN 128/2022, o recolhimento em atraso feito após a perda da qualidade de segurado (e antes do fato gerador) pode ser computado para manutenção dessa qualidade, EXCETO para o:",
+    "opcoes": [
+      "segurado facultativo.",
+      "Microempreendedor Individual.",
+      "segurado especial que contribui facultativamente.",
+      "contribuinte individual que recolhe as próprias contribuições."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 185, §§ 1º e 2º, da IN 128/2022. A regra também não se aplica ao contribuinte individual prestador de serviço quanto a períodos a partir da competência abril/2003 (§ 5º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, a perda da qualidade de segurado ocorre:",
+    "opcoes": [
+      "no último dia do período de graça.",
+      "no primeiro dia do mês seguinte ao término do período de graça.",
+      "na data em que o segurado deixa de exercer atividade remunerada.",
+      "no dia seguinte ao término do prazo para recolhimento da contribuição referente ao mês imediatamente posterior ao final do período de graça."
+    ],
+    "correta": 3,
+    "explicacao": "Art. 186, § 3º, da IN 128/2022."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, se o fato gerador ocorrer durante o período de manutenção da qualidade de segurado e os demais requisitos estiverem atendidos, mas o requerimento for feito depois da perda dessa qualidade:",
+    "opcoes": [
+      "o benefício será indeferido por perda da qualidade de segurado.",
+      "o benefício só será concedido se o segurado recolher novas contribuições.",
+      "o benefício poderá ser concedido.",
+      "o benefício será concedido apenas aos dependentes."
+    ],
+    "correta": 2,
+    "explicacao": "Art. 186, § 4º, da IN 128/2022. A perda da qualidade de segurado também não prejudica a aposentadoria cujos requisitos já tenham sido preenchidos (§ 1º)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "No caso de fuga do segurado recolhido à prisão, segundo a IN 128/2022:",
+    "opcoes": [
+      "o período de graça é reiniciado a partir da data da fuga.",
+      "o período de graça já usufruído antes da reclusão é descontado do prazo de manutenção, a partir da data da fuga.",
+      "a qualidade de segurado é perdida imediatamente na data da fuga.",
+      "o segurado mantém a qualidade de segurado por tempo indeterminado."
+    ],
+    "correta": 1,
+    "explicacao": "Art. 187 da IN 128/2022. Para o recluso, o período de graça é de até 12 meses após o livramento (art. 184, IV)."
+  },
+  {
+    "categoria": "in128",
+    "enunciado": "Segundo a IN 128/2022, o segurado obrigatório que, durante o período de graça, se filia ao RGPS como facultativo e depois deixa de contribuir nessa categoria:",
+    "opcoes": [
+      "pode usufruir o período de graça da condição anterior, se mais vantajoso.",
+      "tem direito apenas ao período de graça de 6 meses do facultativo.",
+      "perde imediatamente a qualidade de segurado.",
+      "tem somados o período de graça da condição anterior e mais 6 meses."
+    ],
+    "correta": 0,
+    "explicacao": "Art. 184, § 7º, da IN 128/2022."
+  }
+]

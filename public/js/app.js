@@ -211,9 +211,11 @@ startBtn.addEventListener('click', async () => {
     }
 });
 
+const CATEGORY_LABELS = { in128: 'IN 128/2022' };
+
 function loadQuestion() {
     const q = currentQuestions[currentQIndex];
-    qCategory.textContent = q.categoria.toUpperCase();
+    qCategory.textContent = CATEGORY_LABELS[q.categoria] || q.categoria.toUpperCase();
     qNumber.textContent = `Questão ${currentQIndex + 1} de ${currentQuestions.length}`;
     qText.textContent = q.enunciado;
 

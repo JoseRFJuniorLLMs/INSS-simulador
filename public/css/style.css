@@ -246,6 +246,19 @@ body {
 .btn-outline { background: white; color: var(--primary); border: 1px solid var(--gray-300); padding: 8px 16px; font-size: 14px; }
 .btn-outline:hover { background: var(--primary-light); }
 
+/* Admin Import */
+.import-box {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 12px;
+  margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--gray-200);
+}
+.import-box h3 { font-size: 18px; color: var(--gray-800); }
+.import-box p { font-size: 14px; color: var(--gray-600); }
+.import-box code { background: var(--gray-100); padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+.import-summary { font-weight: 600; color: var(--gray-700) !important; white-space: pre-line; }
+#import-msg { padding: 12px; border-radius: 8px; font-weight: 600; width: 100%; text-align: center; }
+#import-msg.success { background: var(--success-light); color: var(--success); }
+#import-msg.error { background: var(--danger-light); color: var(--danger); }
+
 /* ============================================
    RETRY BADGE (Spaced Repetition)
    ============================================ */

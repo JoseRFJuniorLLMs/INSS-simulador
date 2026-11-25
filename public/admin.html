@@ -48,6 +48,7 @@
                         <option value="informatica">Informática</option>
                         <option value="administrativo">Dir. Administrativo</option>
                         <option value="constitucional">Dir. Constitucional</option>
+                        <option value="in128">IN 128/2022</option>
                     </select>
                 </div>
                 
@@ -84,6 +85,15 @@
                 <button type="submit" class="btn btn-primary" id="btn-submit">Salvar no Banco de Dados</button>
                 <p id="form-msg" class="hidden"></p>
             </form>
+
+            <div id="import-box" class="import-box hidden">
+                <h3>Importar questões em lote</h3>
+                <p>Escolha um arquivo <code>.json</code> com uma lista de questões (campos: <code>categoria</code>, <code>enunciado</code>, <code>opcoes</code> com 4 alternativas, <code>correta</code> de 0 a 3 e <code>explicacao</code>). Questões cujo enunciado já existe no banco são ignoradas.</p>
+                <input type="file" id="import-file" accept=".json,application/json">
+                <p id="import-summary" class="import-summary hidden"></p>
+                <button type="button" id="btn-import" class="btn btn-primary" disabled>Importar questões</button>
+                <p id="import-msg" class="hidden"></p>
+            </div>
         </div>
     </main>
 

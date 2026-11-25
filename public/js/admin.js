@@ -1,5 +1,5 @@
 import { db, isMockMode } from './firebase-config.js';
-import { collection, addDoc, doc, getDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore.js";
+import { collection, addDoc, doc, getDoc, getDocs, writeBatch, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore.js";
 import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-auth.js";
 
 const form = document.getElementById('add-question-form');
@@ -11,6 +11,12 @@ const btnLogin = document.getElementById('btn-login');
 const authUser = document.getElementById('auth-user');
 const authEmail = document.getElementById('auth-email');
 const btnLogout = document.getElementById('btn-logout');
+
+const importBox = document.getElementById('import-box');
+const importFile = document.getElementById('import-file');
+const importSummary = document.getElementById('import-summary');
+const btnImport = document.getElementById('btn-import');
+const importMsg = document.getElementById('import-msg');
 
 let isAdmin = false;
 
@@ -31,6 +37,7 @@ function showStatus(text, type = '') {
 function showSignedOut() {
     isAdmin = false;
     form.classList.add('hidden');
+    importBox.classList.add('hidden');
     authUser.classList.add('hidden');
     btnLogin.classList.remove('hidden');
     btnLogin.disabled = false;
@@ -43,6 +50,7 @@ function showSignedIn(user, admin) {
     authUser.classList.remove('hidden');
     authEmail.textContent = user.email;
     form.classList.toggle('hidden', !admin);
+    importBox.classList.toggle('hidden', !admin);
     if (admin) {
         showStatus('');
     } else {
@@ -186,3 +194,126 @@ function showMessage(msg, type) {
         formMsg.classList.add('hidden');
     }, 5000);
 }
+
+// ============================================
+// IMPORTAÇÃO EM LOTE (arquivo JSON)
+// ============================================
+// Mesmas regras do firestore.rules, para avisar antes de enviar.
+const CATEGORIAS = ['seguridade', 'portugues', 'informatica', 'administrativo', 'constitucional', 'in128'];
+const MAX_TEXTO = 5000;
+const textoOk = (t) => typeof t === 'string' && t.trim().length > 0 && t.length <= MAX_TEXTO;
+const normalizar = (t) => t.replace(/\s+/g, ' ').trim().toLowerCase();
+
+let questoesParaImportar = [];
+
+function validarQuestao(q, i) {
+    const n = `Questão ${i + 1}`;
+    if (!q || typeof q !== 'object') return `${n}: formato inválido`;
+    if (!CATEGORIAS.includes(q.categoria)) return `${n}: categoria "${q.categoria}" não existe`;
+    if (!textoOk(q.enunciado)) return `${n}: enunciado vazio ou longo demais`;
+    if (!textoOk(q.explicacao)) return `${n}: explicação vazia ou longa demais`;
+    if (!Array.isArray(q.opcoes) || q.opcoes.length !== 4 || !q.opcoes.every(textoOk)) return `${n}: precisa de exatamente 4 alternativas preenchidas`;
+    if (!Number.isInteger(q.correta) || q.correta < 0 || q.correta > 3) return `${n}: "correta" deve ser 0, 1, 2 ou 3`;
+    return null;
+}
+
+function showImportMessage(msg, type) {
+    importMsg.textContent = msg;
+    importMsg.className = type;
+}
+
+importFile.addEventListener('change', async () => {
+    questoesParaImportar = [];
+    btnImport.disabled = true;
+    importMsg.className = 'hidden';
+    importSummary.classList.add('hidden');
+    const file = importFile.files[0];
+    if (!file) return;
+
+    let dados;
+    try {
+        dados = JSON.parse(await file.text());
+    } catch {
+        showImportMessage('O arquivo não é um JSON válido.', 'error');
+        return;
+    }
+    if (!Array.isArray(dados)) {
+        showImportMessage('O arquivo deve conter uma lista de questões: [ {...}, {...} ].', 'error');
+        return;
+    }
+
+    const erros = [];
+    dados.forEach((q, i) => {
+        const erro = validarQuestao(q, i);
+        if (erro) { erros.push(erro); return; }
+        // Embaralha as alternativas mantendo a indicação da correta
+        const ordem = [0, 1, 2, 3];
+        for (let k = ordem.length - 1; k > 0; k--) {
+            const j = Math.floor(Math.random() * (k + 1));
+            [ordem[k], ordem[j]] = [ordem[j], ordem[k]];
+        }
+        questoesParaImportar.push({
+            categoria: q.categoria,
+            enunciado: q.enunciado.trim(),
+            opcoes: ordem.map(o => q.opcoes[o].trim()),
+            correta: ordem.indexOf(q.correta),
+            explicacao: q.explicacao.trim()
+        });
+    });
+
+    const porCategoria = {};
+    questoesParaImportar.forEach(q => { porCategoria[q.categoria] = (porCategoria[q.categoria] || 0) + 1; });
+    const resumo = Object.entries(porCategoria).map(([c, n]) => `${c}: ${n}`).join(', ');
+    let texto = `${questoesParaImportar.length} questão(ões) válida(s)${resumo ? ` (${resumo})` : ''}.`;
+    if (erros.length) texto += `\n${erros.length} com problema (não serão importadas):\n` + erros.slice(0, 10).join('\n') + (erros.length > 10 ? '\n...' : '');
+    importSummary.textContent = texto;
+    importSummary.classList.remove('hidden');
+    btnImport.disabled = questoesParaImportar.length === 0;
+});
+
+btnImport.addEventListener('click', async () => {
+    if (!isAdmin || questoesParaImportar.length === 0) return;
+    btnImport.disabled = true;
+    importFile.disabled = true;
+    btnImport.textContent = 'Verificando duplicadas...';
+
+    try {
+        const existentes = new Set();
+        (await getDocs(collection(db, 'questoes'))).forEach(d => {
+            const e = d.data().enunciado;
+            if (typeof e === 'string') existentes.add(normalizar(e));
+        });
+
+        const vistas = new Set();
+        const novas = questoesParaImportar.filter(q => {
+            const k = normalizar(q.enunciado);
+            if (existentes.has(k) || vistas.has(k)) return false;
+            vistas.add(k);
+            return true;
+        });
+        const ignoradas = questoesParaImportar.length - novas.length;
+
+        btnImport.textContent = 'Importando...';
+        for (let i = 0; i < novas.length; i += 400) {
+            const batch = writeBatch(db);
+            novas.slice(i, i + 400).forEach(q => {
+                batch.set(doc(collection(db, 'questoes')), { ...q, criadoEm: serverTimestamp() });
+            });
+            await batch.commit();
+        }
+
+        showImportMessage(`${novas.length} questão(ões) importada(s).` + (ignoradas ? ` ${ignoradas} ignorada(s) por já existirem.` : ''), 'success');
+        questoesParaImportar = [];
+        importFile.value = '';
+        importSummary.classList.add('hidden');
+    } catch (e) {
+        console.error('Erro na importação:', e);
+        showImportMessage(e && e.code === 'permission-denied'
+            ? 'Sem permissão para salvar. Verifique se a sua conta está na lista de administradores.'
+            : 'Erro ao importar. Nada foi salvo do lote que falhou; veja o console.', 'error');
+        btnImport.disabled = false;
+    } finally {
+        importFile.disabled = false;
+        btnImport.textContent = 'Importar questões';
+    }
+});

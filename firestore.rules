@@ -25,7 +25,7 @@ service cloud.firestore {
     function questaoValida(q) {
       return q.keys().hasAll(['categoria', 'enunciado', 'opcoes', 'correta', 'explicacao'])
         && q.keys().hasOnly(['categoria', 'enunciado', 'opcoes', 'correta', 'explicacao', 'criadoEm'])
-        && q.categoria in ['seguridade', 'portugues', 'informatica', 'administrativo', 'constitucional']
+        && q.categoria in ['seguridade', 'portugues', 'informatica', 'administrativo', 'constitucional', 'in128']
         && textoValido(q.enunciado)
         && textoValido(q.explicacao)
         && q.opcoes is list && q.opcoes.size() == 4
